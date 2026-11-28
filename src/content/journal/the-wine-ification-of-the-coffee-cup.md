@@ -8,7 +8,6 @@ cover: /images/journal/the-wine-ification-of-the-coffee-cup/cover.jpg
 coverAlt: "Jean-Étienne Liotard’s painting of a young woman in a white cap and silver-grey dress, seated at a small blue table with a gold coffee pot, cups and a tray, in a green room"
 coverFocus: center
 keywords: ["Coffee", "Artisanal", "Craft"]
-draft: true                 # hidden until published
 ---
 
 Sitting in a café one evening, I found myself lost in which coffee to choose. I like to try different varieties in new places, but this menu felt endless; I have been experiencing this a lot lately. It made me think of simpler times, when we just ordered a frothy cup of Nescafé or Bru.
