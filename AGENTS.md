@@ -44,6 +44,7 @@ Most work here is **adding a new post**. Follow this guide exactly.
    git add -A && git commit -m "Add post: <Title>" && git push origin main
    ```
 7. **Report** in a few lines: the URL, the category, the cover, where the images went, any formatting changes, and anything to flag.
+8. **Newsletter (only when asked, and only after the post is live):** if the owner asks to email a post to subscribers, follow `newsletter-after-publish.md` in this folder. It is a local file, kept out of git on purpose because it contains a personal email address. The rules in short: create a Buttondown draft first, never send without the owner's explicit go-ahead, only email the newly published post, and never put the API key in the repo. Do not run this step unless the owner asks for it (the free plan has no RSS-to-email, so sending is manual).
 
 ---
 
