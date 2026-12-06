@@ -13,8 +13,6 @@ How often do we meet someone whose taste in music barely intersects with ours, o
 
 What makes our experience of the same piece of art so different? Is it our temperament, our upbringing, the culture we belong to, or the experiences we accumulate over a lifetime?
 
-And how much of what we consider good art is something we have been taught to admire?
-
 Is our appreciation of art individual or socially constructed? Is it a deeply personal experience or an acquired sensibility? And art itself: is it a truth or a lie?
 
 ## I. Is Art a Lie?
@@ -38,7 +36,7 @@ Coming back to human civilisation, some notably different interpretations of art
 
 Oscar Wilde offered another perspective in his 1889 essay *The Decay of Lying*, written as a dialogue:
 
-*“Life imitates Art far more than Art imitates Life.”*
+<p style="font-size: 1.6rem; line-height: 1.5;"><em>“Life imitates Art far more than Art imitates Life.”</em></p>
 
 He argued that art does not merely reflect the world around us; it influences the very way we perceive and experience it.
 
@@ -64,7 +62,7 @@ But what makes us receptive to certain forms of artistic expression in the first
 
 ## II. Learning to Recognise Beauty
 
-Let us return to the question we began with: why do we differ so much in our perception of art and beauty? What makes a piece of music, a painting or a poem deeply appealing to one person and entirely unremarkable to another?
+Let us return to the question we began with: why do we differ so much in our perception of art and beauty?
 
 There are a number of factors that mould our aesthetic tastes, some inherent and others acquired over the course of our lives.
 
@@ -126,18 +124,12 @@ For many, art is therefore not simply a form of entertainment or aesthetic indul
 
 Naturally, more approachable forms of art like pop music receive wider exposure and are often easier to relate to. Art forms such as opera and formal theatre, on the other hand, can have financial as well as cultural barriers to entry. Their association with particular social circles can further strengthen these distinctions between groups.
 
-Pierre Bourdieu drew a distinction between the *popular aesthetic* and the *cultivated aesthetic*.
-
-In his study of French society, he observed that working-class audiences tended to appreciate art with a recognisable connection to life, while more privileged audiences were generally more receptive to abstraction and artistic experimentation.
-
 Data published by Arts Council England adds to this picture. While the difference in music consumption across socioeconomic groups was marginal, the disparity widened considerably when it came to attending theatre, visiting art galleries or attending ballet and opera.
 
 <figure class="chart">
   <img src="/images/journal/is-art-a-lie/art-and-class-chart.webp" alt="Paired bar chart of the percentage of people taking part in arts activities at least once a year, higher social grades against lower. Listening to music: 98% and 93%. Reading for pleasure: 91% and 78%. Going to the cinema: 80% and 57%. Attending a music concert: 56% and 30%. Painting, drawing or crafts: 38% and 27%. Visiting an art gallery: 49% and 21%. Attending theatre: 61% and 28%. Attending ballet or opera: 21% and 5%." loading="lazy" />
   <figcaption>Percentage participating at least once a year, by social grade. AB: higher and intermediate managerial, administrative and professional occupations; DE: semi-skilled and unskilled manual workers, and people who are casually employed, unemployed or on state benefits. Source: BritainThinks survey for Arts Council England, reported in Arts Council England’s Equality Analysis for its 10-year strategy, 2020-30 (pp. 35-36).</figcaption>
 </figure>
-
-A similar study in Australia found that 96% of respondents engaged with art in some form, irrespective of how frequently they did so. Lower-income groups, however, participated less, with affordability being a considerable barrier to attendance.
 
 The distinction, then, may not necessarily lie in one’s artistic sensitivity, but in one’s access, exposure and familiarity with particular forms of art.
 
