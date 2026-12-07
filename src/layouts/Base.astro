@@ -123,6 +123,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [...baseSchema, ...
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+
+      // Mark the owner's own visits as internal traffic (visit any page once with ?tftj_me=1)
+      if (location.search.indexOf('tftj_me=1') !== -1) localStorage.setItem('tftj_me', '1');
+      if (localStorage.getItem('tftj_me') === '1') gtag('set', {'traffic_type': 'internal'});
+
       gtag('config', 'G-1CW06Q4G07');
 
       // Share button clicks
